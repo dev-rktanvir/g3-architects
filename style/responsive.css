@@ -73,6 +73,14 @@
     .feature-cards {
         text-align: left;
     }
+
+    /* style for fact section */
+    .fact h2{
+        margin-top: 50px;
+    }
+    .fact-cards{
+        grid-template-columns: repeat(1, 1fr);
+    }
 }
 
 /* Responsive Design For Tablet */
@@ -137,5 +145,13 @@
 
     .feature-cards {
         text-align: left;
+    }
+
+    /* style for fact section */
+    .fact h2{
+        margin-top: 50px;
+    }
+    .fact-cards{
+        grid-template-columns: repeat(2, 1fr);
     }
 }
