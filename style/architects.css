@@ -114,7 +114,7 @@ header {
 }
 
 .feature-banner img {
-    margin-left: 92px;
+    
     z-index: 2;
 }
 
@@ -171,4 +171,28 @@ header {
     font-size: 1.25rem;
     font-weight: 600;
     color: var(--clr-text);
+}
+
+/* style for sponsors section */
+.sponspors-title {
+    max-width: 542px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.sponspors-title p {
+    margin-top: 24px;
+}
+
+.brands {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    justify-content: center;
+    gap: 24px;
+}
+
+.brands img {
+    max-width: 170px;
+    margin: 0 auto;
 }
