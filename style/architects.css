@@ -1,0 +1,20 @@
+/* style for header */
+header {
+    padding-top: 50px;
+    padding-bottom: 45px;
+    background-color: var(--clr-bg);
+}
+
+/* style for Navbar */
+.navitems{
+    gap: 70px;
+}
+.navitems a{
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1.44;
+    color: var(--clr-card-heading);
+}
+.mobile-menu img{
+    max-width: 40px;
+}

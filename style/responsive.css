@@ -1,0 +1,31 @@
+/* Responsive Design For Mobile Devices */
+
+@media screen and (max-width: 576px) {
+
+    /* style for navbar */
+    .navbar h2 {
+        font-size: 2rem;
+    }
+
+    .navitems {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+}
+
+/* Responsive Design For Tablet */
+
+@media screen and (min-width: 576px) and (max-width: 992px) {
+
+    /* style for navbar */
+    .navbar h2 {
+        font-size: 2rem;
+    }
+
+    .navitems {
+        gap: 35px;
+    }
+}
