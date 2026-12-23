@@ -75,16 +75,21 @@
     }
 
     /* style for fact section */
-    .fact h2{
+    .fact h2 {
         margin-top: 50px;
     }
-    .fact-cards{
+
+    .fact-cards {
         grid-template-columns: repeat(1, 1fr);
     }
 
     /* style for sponsors section */
-    .brands{
+    .brands {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        font-size: 1rem;
     }
 }
 
@@ -153,15 +158,20 @@
     }
 
     /* style for fact section */
-    .fact h2{
+    .fact h2 {
         margin-top: 50px;
     }
-    .fact-cards{
+
+    .fact-cards {
         grid-template-columns: repeat(2, 1fr);
     }
 
     /* style for sponsors section */
-    .brands{
+    .brands {
         grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-container {
+        font-size: 1rem;
     }
 }
