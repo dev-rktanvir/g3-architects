@@ -8,6 +8,10 @@
         padding-top: 60px !important;
     }
 
+    .section-title {
+        font-size: 2.5rem;
+    }
+
     /* style for header */
     header {
         padding: 25px 0;
@@ -46,6 +50,28 @@
 
     .quick-list-content {
         text-align: center;
+    }
+
+    /* style for feature section */
+    .feature {
+        flex-direction: column;
+    }
+
+    .feature-content {
+        text-align: center;
+    }
+
+    .feature-banner img {
+        margin-left: 0;
+    }
+
+    .feature-banner .btn {
+        font-size: 3.5rem;
+        bottom: -60px;
+    }
+
+    .feature-cards {
+        text-align: left;
     }
 }
 
@@ -88,5 +114,28 @@
 
     .quick-list-content {
         text-align: center;
+    }
+
+    /* style for feature section */
+    .feature {
+        flex-direction: column;
+    }
+
+    .feature-content {
+        text-align: center;
+        max-width: 90%;
+    }
+
+    .feature-banner img {
+        margin-left: 0;
+    }
+
+    .feature-banner .btn {
+        font-size: 3.5rem;
+        bottom: -60px;
+    }
+
+    .feature-cards {
+        text-align: left;
     }
 }

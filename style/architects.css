@@ -6,59 +6,131 @@ header {
 }
 
 /* style for Navbar */
-.navitems{
+.navitems {
     gap: 70px;
 }
-.navitems a{
+
+.navitems a {
     font-size: 1.125rem;
     font-weight: 500;
     line-height: 1.44;
     color: var(--clr-card-heading);
 }
-.mobile-menu img{
+
+.mobile-menu img {
     max-width: 40px;
 }
 
 /* style for hero section */
 
-.hero-content{
+.hero-content {
     max-width: 868px;
     margin: 100px auto 50px;
     text-align: center;
 }
-.hero-content h1{
+
+.hero-content h1 {
     font-size: 4rem;
     font-weight: 700;
     color: var(--clr-secondary);
 }
-.hero-content p{
+
+.hero-content p {
     margin-top: 24px;
     margin-bottom: 32px;
 }
-.hero-banner{
+
+.hero-banner {
     border-radius: 8px;
 }
 
 /* style for quick list section */
 
-.quick-list{
+.quick-list {
     max-width: 1318px;
     margin: 0 auto;
     padding: 0 12px;
     gap: 70px;
 }
-.quick-list-banner{
+
+.quick-list-banner {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
 }
-.quick-list-banner img{
+
+.quick-list-banner img {
     border-radius: 8px;
 }
-.quick-list-content{
+
+.quick-list-content {
     max-width: 537px;
 }
-.quick-list-content p{
+
+.quick-list-content p {
     margin-top: 24px;
     margin-bottom: 32px;
+}
+
+/* style for feature section */
+
+.feature {
+    gap: 54px;
+}
+
+.feature-content {
+    max-width: 586px;
+}
+
+.feature-content h2 {
+    border-left: 5px solid var(--clr-primary);
+    padding-left: 21px;
+    margin-bottom: 24px;
+}
+
+.feature-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.feature-card {
+    border-radius: 8px;
+    background-color: var(--clr-white);
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.06);
+    padding: 30px 42px 30px 30px;
+}
+
+.feature-card h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--clr-secondary);
+    margin-bottom: 10px;
+}
+
+.feature-banner {
+    position: relative;
+}
+
+.feature-banner img {
+    margin-left: 92px;
+    z-index: 2;
+}
+
+.feature-banner .btn {
+    font-size: 4.063rem;
+    line-height: 1.07;
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    z-index: 5;
+    position: absolute;
+    bottom: 0px;
+}
+
+.feature-banner span {
+    font-size: 1.563rem;
+    font-weight: 500;
+    line-height: 1.6;
 }
