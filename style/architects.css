@@ -38,3 +38,27 @@ header {
 .hero-banner{
     border-radius: 8px;
 }
+
+/* style for quick list section */
+
+.quick-list{
+    max-width: 1318px;
+    margin: 0 auto;
+    padding: 0 12px;
+    gap: 70px;
+}
+.quick-list-banner{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+.quick-list-banner img{
+    border-radius: 8px;
+}
+.quick-list-content{
+    max-width: 537px;
+}
+.quick-list-content p{
+    margin-top: 24px;
+    margin-bottom: 32px;
+}

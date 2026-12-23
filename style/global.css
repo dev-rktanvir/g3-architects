@@ -59,6 +59,10 @@ html {
     text-transform: capitalize;
 }
 
+.section-top-padding {
+    padding-top: 130px !important;
+}
+
 .hide {
     display: none;
 }

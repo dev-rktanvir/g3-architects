@@ -2,6 +2,12 @@
 
 @media screen and (max-width: 576px) {
 
+    /* Global style */
+
+    .section-top-padding {
+        padding-top: 60px !important;
+    }
+
     /* style for header */
     header {
         padding: 25px 0;
@@ -28,11 +34,30 @@
     .hero-content h1 {
         font-size: 2.5rem;
     }
+
+    /* style for Quick List section */
+    .quick-list {
+        flex-direction: column-reverse;
+    }
+
+    .quick-list-banner {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .quick-list-content {
+        text-align: center;
+    }
 }
 
 /* Responsive Design For Tablet */
 
 @media screen and (min-width: 576px) and (max-width: 992px) {
+
+    /* Global style */
+
+    .section-top-padding {
+        padding-top: 80px !important;
+    }
 
     /* style for navbar */
     .navbar h2 {
@@ -50,5 +75,18 @@
 
     .hero-content h1 {
         font-size: 3.3rem;
+    }
+
+    /* style for Quick List section */
+    .quick-list {
+        flex-direction: column-reverse;
+    }
+
+    .quick-list-banner {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quick-list-content {
+        text-align: center;
     }
 }
