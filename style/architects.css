@@ -18,3 +18,23 @@ header {
 .mobile-menu img{
     max-width: 40px;
 }
+
+/* style for hero section */
+
+.hero-content{
+    max-width: 868px;
+    margin: 100px auto 50px;
+    text-align: center;
+}
+.hero-content h1{
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--clr-secondary);
+}
+.hero-content p{
+    margin-top: 24px;
+    margin-bottom: 32px;
+}
+.hero-banner{
+    border-radius: 8px;
+}

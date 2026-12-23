@@ -2,6 +2,11 @@
 
 @media screen and (max-width: 576px) {
 
+    /* style for header */
+    header {
+        padding: 25px 0;
+    }
+
     /* style for navbar */
     .navbar h2 {
         font-size: 2rem;
@@ -13,6 +18,15 @@
 
     .mobile-menu {
         display: block;
+    }
+
+    /* style for hero section */
+    .hero-content {
+        margin-top: 70px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
     }
 }
 
@@ -27,5 +41,14 @@
 
     .navitems {
         gap: 35px;
+    }
+
+    /* style for hero section */
+    .hero-content {
+        max-width: 640px;
+    }
+
+    .hero-content h1 {
+        font-size: 3.3rem;
     }
 }
